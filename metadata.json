@@ -1,0 +1,8 @@
+{
+  "name": "HANY STUDENTS MANAGER",
+  "description": "إدارة الطلاب والمجموعات والحضور والاشتراكات والدرجات وجدول الحصص مع تطبيق الإدارة والتحكم بالتراخيص.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
